@@ -1,6 +1,6 @@
-# SWYNEX Task 02: Digital Controller in Verilog
+# SWYNEX Task 03: Digital Controller in Verilog
 
-A synthesizable controller with one registered output.
+A synthesizable controller & testbench with one registered output.
 
 ## Behaviour
 On each rising edge of `clk`:
