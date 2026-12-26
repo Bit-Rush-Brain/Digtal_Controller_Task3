@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,evidence waveform (case T08: 75-85 ns)
+T02,Missing or empty input,x,x,PASS, evidence waveform png (case M01: 165-175 ns)
+T03,Constraint violation,0,0,PASS, eviidence waveform (case C01: from 185 ns)
